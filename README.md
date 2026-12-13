@@ -1,3 +1,11 @@
+LIVE HOST LINK ON VERCEL
+https://jalraksha-aj50g55gv-nandhuraj205-3397s-projects.vercel.app
+
+SOURCE CODE
+https://github.com/Nandhini3Devaraj/jalraksha
+
+BACKEND API
+https://jalraksha-lqk4.onrender.com/api/dashboard/summary
 # 🌊 JalRaksha — Water Health Intelligence System
 
 > **Real-time water quality monitoring, disease outbreak detection, and risk prediction for Chennai metropolitan areas.**
